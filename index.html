@@ -86,16 +86,23 @@
   .mock{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 18px 44px rgba(20,33,61,.09)}
   .mock-bar{display:flex;align-items:center;gap:9px;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:9px 14px}
   .mock-bar svg{flex:0 0 14px}
-  .mock-bar i{font-style:normal;color:#5b6678;font-size:13.5px}
+  .mock-bar i{font-style:normal;color:var(--ink);font-size:13.5px;font-weight:600}
   .mock-list{margin-top:12px;display:grid;gap:9px}
-  .mock-item{border:1px solid var(--line);border-radius:11px;padding:11px 13px;display:flex;gap:11px;align-items:center}
-  .mock-item .pin{flex:0 0 30px;width:30px;height:30px;border-radius:8px;background:var(--paper-3);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#8b95a6}
-  .mock-item .lines{flex:1}
-  .mock-item .lines b{display:block;height:8px;border-radius:4px;background:#dde2e9}
-  .mock-item .lines em{display:block;height:7px;border-radius:4px;background:#eceff3;margin-top:6px;width:56%;font-style:normal}
-  .mock-item.on{background:#fbfaf6;border-color:#e6d9bf}
-  .mock-item.on .pin{background:var(--accent-soft);color:var(--accent)}
-  .mock-cap{margin-top:12px;font-size:12px;color:var(--muted);text-align:center}
+  .mock-item{border:1px solid var(--line);border-radius:12px;padding:12px 13px;display:flex;gap:11px;align-items:flex-start}
+  .mock-item .pin{flex:0 0 26px;width:26px;height:26px;border-radius:7px;background:var(--paper-3);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#8b95a6;margin-top:2px}
+  .mock-item .info{flex:1;min-width:0}
+  .mock-item .top{display:flex;align-items:center;justify-content:space-between;gap:6px}
+  .mock-item .name{font-size:13.5px;font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mock-item .badge{font-size:10.5px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:2px 7px;border-radius:999px;white-space:nowrap}
+  .mock-item .meta{font-size:12px;color:var(--muted);margin-top:2px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+  .mock-item .stars{color:#d99418;font-weight:700}
+  .mock-item .ok{color:#1d7a46;font-weight:600}
+  .mock-item .warn{color:#9a6720}
+  .mock-item .acts{display:flex;gap:6px;margin-top:8px}
+  .mock-item .acts span{font-size:11px;font-weight:600;color:var(--navy);background:#fff;border:1px solid #cfd6e0;border-radius:999px;padding:2px 9px}
+  .mock-item.on{background:#fbfaf6;border-color:#dec99c;box-shadow:0 4px 12px rgba(169,119,42,.08)}
+  .mock-item.on .pin{background:var(--navy);color:#fff}
+  .mock-cap{margin-top:12px;font-size:11.5px;color:var(--muted);text-align:center}
 
   /* generic section */
   section{padding:74px 0}
@@ -261,14 +268,33 @@
       <div class="mock" aria-hidden="true">
         <div class="mock-bar">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="#6b7789" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="#6b7789" stroke-width="2" stroke-linecap="round"/></svg>
-          <i>근처 치과</i>
+          <i>근처 한인 치과</i>
         </div>
         <div class="mock-list">
-          <div class="mock-item on"><span class="pin">1</span><span class="lines"><b></b><em></em></span></div>
-          <div class="mock-item"><span class="pin">2</span><span class="lines"><b></b><em></em></span></div>
-          <div class="mock-item"><span class="pin">3</span><span class="lines"><b></b><em></em></span></div>
+          <div class="mock-item on">
+            <span class="pin">1</span>
+            <div class="info">
+              <div class="top"><span class="name">정비된 우리 업체 예시</span><span class="badge">상위 3곳</span></div>
+              <div class="meta"><span class="stars">★ 4.9</span><span>(128)</span><span>·</span><span class="ok">영업 중</span><span>·</span><span>사진 24장</span></div>
+              <div class="acts"><span>전화</span><span>웹사이트</span><span>길찾기</span></div>
+            </div>
+          </div>
+          <div class="mock-item">
+            <span class="pin">2</span>
+            <div class="info">
+              <div class="top"><span class="name">프로필 미정리 업체 B</span></div>
+              <div class="meta"><span class="stars">★ 4.2</span><span>(19)</span><span>·</span><span class="warn">영업시간 누락</span></div>
+            </div>
+          </div>
+          <div class="mock-item">
+            <span class="pin">3</span>
+            <div class="info">
+              <div class="top"><span class="name">프로필 미정리 업체 C</span></div>
+              <div class="meta"><span class="stars">★ 3.8</span><span>(7)</span><span>·</span><span class="warn">사진 없음</span></div>
+            </div>
+          </div>
         </div>
-        <div class="mock-cap">설명을 돕기 위한 예시 화면입니다</div>
+        <div class="mock-cap">이해를 돕기 위한 예시 화면이며 실제 검색 결과가 아닙니다</div>
       </div>
     </div>
   </section>
