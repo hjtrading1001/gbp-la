@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visibilidad en Google Maps y Perfil de Negocio | URBAN HJ</title>
+<meta name="description" content="Auditamos y optimizamos Perfiles de Negocio de Google para negocios locales en EE. UU. Auditoría de 25 puntos: categorías, fotos, horarios, preguntas y respuestas, reseñas y consistencia en directorios. Los Angeles, CA.">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="es" href="https://gbp.urbanhjshop.com/es/">
+<link rel="alternate" hreflang="en" href="https://gbp.urbanhjshop.com/en/">
+<link rel="alternate" hreflang="ko" href="https://gbp.urbanhjshop.com/">
+<link rel="alternate" hreflang="x-default" href="https://gbp.urbanhjshop.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿No aparece entre los 3 primeros del mapa? Sus clientes llaman a otro.">
+<meta property="og:description" content="Optimización de Google Business Profile para negocios locales. Empiece con una mini auditoría gratuita.">
+<meta property="og:locale" content="es_US">
+<meta name="theme-color" content="#14213d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314213d'/%3E%3Ccircle cx='32' cy='27' r='9' fill='none' stroke='%23e8b04b' stroke-width='4'/%3E%3Cpath d='M32 60 L20 38 h24 z' fill='%23e8b04b'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --navy:#14213d;
+    --navy-soft:#1d2f52;
+    --ink:#1c2536;
+    --body:#414d63;
+    --muted:#6b7789;
+    --line:#e2e6ec;
+    --paper:#ffffff;
+    --paper-2:#f6f7f9;
+    --paper-3:#eef1f5;
+    --accent:#a9772a;
+    --accent-soft:#f7f1e4;
+    --radius:14px;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--body);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+    font-size:17px;
+    line-height:1.7;
+    letter-spacing:-0.006em;
+    overflow-wrap:anywhere;
+  }
+  h1,h2,h3,h4{color:var(--ink);line-height:1.3;letter-spacing:-0.025em;margin:0;font-weight:700}
+  p{margin:0}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;border-radius:8px;z-index:50}
+
+  /* header */
+  .site-head{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid var(--line)}
+  .head-in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:66px}
+  .head-right{display:flex;align-items:center;gap:8px}
+  .lang{display:inline-flex;align-items:center;color:var(--muted);text-decoration:none;font-size:12.5px;font-weight:600;letter-spacing:.02em;border:1px solid var(--line);border-radius:999px;padding:6px 10px;white-space:nowrap;transition:color .18s ease,border-color .18s ease}
+  .lang:hover{color:var(--navy);border-color:#c3cbd7}
+  .sm{display:none}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+  .brand .mark{width:30px;height:30px;flex:0 0 30px;border-radius:8px;background:var(--navy);display:flex;align-items:center;justify-content:center}
+  .brand .mark svg{display:block}
+  .brand b{display:block;color:var(--ink);font-size:15px;letter-spacing:.02em;line-height:1.2}
+  .brand span{display:block;color:var(--muted);font-size:11.5px;letter-spacing:.02em;line-height:1.3}
+  .head-cta{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:10px 16px;border-radius:999px;white-space:nowrap;transition:background .18s ease}
+  .head-cta:hover{background:var(--navy-soft)}
+
+  /* hero */
+  .hero{background:linear-gradient(180deg,#fbfcfd 0%,#f4f6f9 100%);border-bottom:1px solid var(--line);padding:64px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.32fr .68fr;gap:44px;align-items:center}
+  .eyebrow{display:inline-block;font-size:12.5px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:18px}
+  .hero h1{font-size:clamp(28px,3.3vw,41px);letter-spacing:-0.03em;line-height:1.24;color:var(--navy)}
+  .br-desk{display:none}
+  @media (min-width:901px){.br-desk{display:inline}}
+  .hero h1 em{font-style:normal;box-shadow:inset 0 -0.42em 0 var(--accent-soft)}
+  .hero .sub{margin-top:22px;font-size:17.5px;color:var(--body);max-width:33em}
+  .hero .note{margin-top:14px;font-size:14px;color:var(--muted)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:16px;padding:15px 24px;border-radius:10px;transition:background .18s ease,border-color .18s ease,transform .18s ease}
+  .btn-primary{background:var(--navy);color:#fff;box-shadow:0 6px 18px rgba(20,33,61,.14)}
+  .btn-primary:hover{background:var(--navy-soft)}
+  .btn-ghost{background:#fff;color:var(--navy);border:1px solid #cfd6e0}
+  .btn-ghost:hover{border-color:#aab6c6}
+
+  /* hero mock */
+  .mock{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 18px 44px rgba(20,33,61,.09)}
+  .mock-bar{display:flex;align-items:center;gap:9px;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:9px 14px}
+  .mock-bar svg{flex:0 0 14px}
+  .mock-bar i{font-style:normal;color:#5b6678;font-size:13.5px}
+  .mock-list{margin-top:12px;display:grid;gap:9px}
+  .mock-item{border:1px solid var(--line);border-radius:11px;padding:11px 13px;display:flex;gap:11px;align-items:center}
+  .mock-item .pin{flex:0 0 30px;width:30px;height:30px;border-radius:8px;background:var(--paper-3);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#8b95a6}
+  .mock-item .lines{flex:1}
+  .mock-item .lines b{display:block;height:8px;border-radius:4px;background:#dde2e9}
+  .mock-item .lines em{display:block;height:7px;border-radius:4px;background:#eceff3;margin-top:6px;width:56%;font-style:normal}
+  .mock-item.on{background:#fbfaf6;border-color:#e6d9bf}
+  .mock-item.on .pin{background:var(--accent-soft);color:var(--accent)}
+  .mock-cap{margin-top:12px;font-size:12px;color:var(--muted);text-align:center}
+
+  /* generic section */
+  section{padding:74px 0}
+  .sec-head{max-width:44em}
+  .sec-kicker{font-size:12.5px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:12px}
+  h2{font-size:clamp(24px,3.3vw,32px);letter-spacing:-0.03em}
+  .sec-head p{margin-top:14px;color:var(--body)}
+
+  /* problem */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+  .step{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px}
+  .step .n{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--muted)}
+  .step h3{font-size:17.5px;margin-top:8px}
+  .step p{font-size:15px;margin-top:8px;color:var(--body)}
+  .callout{margin-top:26px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 10px 10px 0;padding:16px 20px;font-size:15px;color:#5d4a25}
+
+  /* pricing */
+  .pricing{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px;align-items:stretch}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;display:flex;flex-direction:column}
+  .card.feat{border-color:var(--navy);box-shadow:0 14px 34px rgba(20,33,61,.1);position:relative}
+  .card.feat::before{content:"EMPIECE AQUÍ";position:absolute;top:-11px;left:24px;background:var(--navy);color:#fff;font-size:11px;letter-spacing:.06em;font-weight:700;padding:4px 10px;border-radius:999px}
+  .card .tier{font-size:12.5px;letter-spacing:.1em;color:var(--muted);font-weight:700}
+  .card h3{font-size:20px;margin-top:8px;letter-spacing:-0.02em}
+  .price{margin-top:16px;display:flex;align-items:baseline;gap:7px}
+  .price b{font-size:32px;color:var(--navy);letter-spacing:-0.03em;line-height:1}
+  .price span{font-size:13.5px;color:var(--muted)}
+  .card .for{margin-top:12px;font-size:14.5px;color:var(--muted);min-height:3.4em}
+  .card ul{list-style:none;padding:0;margin:18px 0 0;border-top:1px solid var(--line);padding-top:18px;display:grid;gap:10px}
+  .card li{position:relative;padding-left:20px;font-size:14.5px;color:var(--body)}
+  .card li::before{content:"";position:absolute;left:0;top:.68em;width:7px;height:7px;border-radius:2px;background:var(--accent);opacity:.75}
+  .card .card-cta{margin-top:auto;padding-top:22px}
+  .card .card-cta a{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:14.5px;padding:12px;border-radius:9px;border:1px solid #cfd6e0;color:var(--navy)}
+  .card .card-cta a:hover{background:var(--paper-2)}
+  .card.feat .card-cta a{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .card.feat .card-cta a:hover{background:var(--navy-soft)}
+  .price-foot{margin-top:26px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px}
+  .honest{margin-top:18px;background:#fff;border:1px dashed #cfd6e0;border-radius:12px;padding:16px 20px;font-size:14.5px;color:#3d4a5f}
+
+  /* what we do */
+  .what-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+  .what{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px}
+  .what .ico{width:34px;height:34px;border-radius:9px;background:var(--paper-3);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .what h3{font-size:16.5px}
+  .what p{font-size:14.5px;margin-top:8px;color:var(--body)}
+  .what .tag{display:inline-block;margin-top:12px;font-size:11.5px;letter-spacing:.06em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+  .audit-note{margin-top:26px;font-size:14.5px;color:var(--muted)}
+
+  /* why */
+  .why{background:var(--navy);color:#dbe2ec;border-radius:0}
+  .why h2{color:#fff}
+  .why .sec-kicker{color:#e8b04b}
+  .why .sec-head p{color:#c2cddd}
+  .why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:34px}
+  .why-item{border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:22px 22px;background:rgba(255,255,255,.035)}
+  .why-item h3{color:#fff;font-size:16.5px}
+  .why-item p{color:#c2cddd;font-size:14.5px;margin-top:8px}
+  .why .disclaimer{margin-top:26px;font-size:13.5px;color:#9fadc2;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}
+
+  /* faq */
+  details{border-bottom:1px solid var(--line);padding:0}
+  details summary{list-style:none;cursor:pointer;padding:20px 34px 20px 0;position:relative;font-weight:700;color:var(--ink);font-size:16.5px}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";position:absolute;right:4px;top:17px;font-size:22px;font-weight:400;color:var(--muted);line-height:1}
+  details[open] summary::after{content:"–"}
+  details .ans{padding:0 0 22px;font-size:15.5px;color:var(--body);max-width:46em}
+  .faq-list{margin-top:26px;border-top:1px solid var(--line)}
+
+  /* contact */
+  .contact{background:var(--paper-2);border-top:1px solid var(--line)}
+  .contact-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:40px;margin-top:30px;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+  .contact-box h2{font-size:clamp(22px,3vw,28px)}
+  .contact-box p{margin-top:12px;font-size:15.5px}
+  .mailbox{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .mailbox .lbl{font-size:11.5px;letter-spacing:.12em;color:var(--muted);font-weight:700}
+  .mailbox a.mail{display:block;margin-top:8px;font-size:17px;font-weight:700;color:var(--navy);text-decoration:none;word-break:break-all}
+  .mailbox a.mail:hover{text-decoration:underline}
+  .mailbox .hint{margin-top:14px;font-size:13.5px;color:var(--muted)}
+  .mailbox .btn{width:100%;margin-top:16px}
+
+  /* footer */
+  footer{padding:38px 0 54px;border-top:1px solid var(--line);background:#fff}
+  .foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:flex-start}
+  .foot-brand b{display:block;color:var(--ink);font-size:15px;letter-spacing:.02em}
+  .foot-brand span{display:block;font-size:13.5px;color:var(--muted);margin-top:4px}
+  .foot-meta{font-size:12.5px;color:var(--muted);max-width:34em;text-align:right}
+  .foot-meta a{color:var(--muted)}
+
+  @media (max-width:900px){
+    .hero{padding:48px 0 46px}
+    .hero-grid{grid-template-columns:1fr;gap:34px}
+    .mock{order:2}
+    .steps,.cards,.what-grid{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:1fr}
+    .contact-box{grid-template-columns:1fr;padding:28px}
+    section{padding:56px 0}
+    .foot-in{flex-direction:column}
+    .foot-meta{text-align:left}
+    .card.feat{box-shadow:0 10px 24px rgba(20,33,61,.08)}
+  }
+  @media (max-width:600px){
+    body{font-size:16.5px}
+    .wrap{padding:0 16px}
+    .head-in{height:60px;gap:6px}
+    .head-right{gap:5px}
+    .brand span span{display:none}
+    .brand b{font-size:14px}
+    .lang{font-size:11.5px;padding:5px 8px}
+    .lang .lg,.head-cta .lg{display:none}
+    .lang .sm,.head-cta .sm{display:inline}
+    .head-cta{font-size:12px;padding:8px 10px}
+    .hero h1{font-size:29px;letter-spacing:-0.03em}
+    .hero .sub{font-size:16.5px}
+    .cta-row .btn{width:100%}
+    .btn{padding:14px 18px;font-size:15.5px}
+    .price b{font-size:29px}
+    .contact-box{padding:24px 20px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="URBAN HJ inicio">
+      <span class="mark" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="9.5" r="3.6" stroke="#e8b04b" stroke-width="1.8"/><path d="M12 21.5 6.6 13.8h10.8z" fill="#e8b04b"/></svg>
+      </span>
+      <span>
+        <b>URBAN HJ</b>
+        <span>Optimización de Google Business Profile · Los Angeles</span>
+      </span>
+    </a>
+    <div class="head-right">
+      <a class="lang" href="/" hreflang="ko" lang="ko"><span class="lg">한국어</span><span class="sm">KO</span></a>
+      <a class="lang" href="/en/" hreflang="en" lang="en"><span class="lg">English</span><span class="sm">EN</span></a>
+      <a class="head-cta" href="#contact"><span class="lg">Mini auditoría gratis</span><span class="sm">Gratis</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">GOOGLE BUSINESS PROFILE · LOS ANGELES</div>
+        <h1>¿No aparece entre los 3 primeros?<br class="br-desk"> Sus clientes llaman <em>a otro negocio.</em></h1>
+        <p class="sub">Cuando alguien busca “dentista cerca de mí” o “taller mecánico cerca de mí”, mira los tres primeros resultados del mapa y llama a uno de ellos. Revisamos su <strong>Perfil de Negocio de Google</strong> punto por punto para que el suyo sea el que encuentren y el que inspire confianza.</p>
+        <p class="note">Empiece con una mini auditoría gratuita: le señalamos de 3 a 5 puntos concretos. Sin costo y sin llamadas de venta.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:hjtrading1001@gmail.com?subject=%5BMini%20Auditor%C3%ADa%20Gratuita%5D%20Solicitud&amp;body=Nombre%20del%20negocio%3A%20%0ATipo%20de%20negocio%3A%20%0ACiudad%20%2F%20ZIP%3A%20%0AEnlace%20de%20Google%20Business%20Profile%20(si%20lo%20tiene)%3A%20%0AConsulta%3A%20">Pedir mini auditoría gratis →</a>
+          <a class="btn btn-ghost" href="#pricing">Ver precios y alcance</a>
+        </div>
+      </div>
+
+      <div class="mock" aria-hidden="true">
+        <div class="mock-bar">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="#6b7789" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="#6b7789" stroke-width="2" stroke-linecap="round"/></svg>
+          <i>dentista cerca de mí</i>
+        </div>
+        <div class="mock-list">
+          <div class="mock-item on"><span class="pin">1</span><span class="lines"><b></b><em></em></span></div>
+          <div class="mock-item"><span class="pin">2</span><span class="lines"><b></b><em></em></span></div>
+          <div class="mock-item"><span class="pin">3</span><span class="lines"><b></b><em></em></span></div>
+        </div>
+        <div class="mock-cap">Solo ilustración, no es un resultado real</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- problem -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">CÓMO DECIDEN LOS CLIENTES</div>
+        <h2>De la búsqueda a la llamada en menos de 30 segundos</h2>
+        <p>Más personas abren el mapa cuando necesitan algo al instante que las que hacen clic en un anuncio. La mayoría no compara diez opciones: revisa los <strong>tres primeros perfiles</strong> que ve en pantalla.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="n">01 &nbsp;BÚSQUEDA</div>
+          <h3>Una búsqueda de “cerca de mí”</h3>
+          <p>Ni siquiera escriben la ciudad. Google ordena los negocios según la ubicación del teléfono y muestra los tres elegidos arriba del todo en el mapa.</p>
+        </div>
+        <div class="step">
+          <div class="n">02 &nbsp;COMPARACIÓN</div>
+          <h3>Fotos, reseñas y abierto ahora</h3>
+          <p>¿Las reseñas son recientes? ¿Las fotos muestran el local real? ¿Está abierto en este momento? Para la mayoría, eso decide todo.</p>
+        </div>
+        <div class="step">
+          <div class="n">03 &nbsp;LLAMADA</div>
+          <h3>El resto ni se mira</h3>
+          <p>Un negocio excelente con un perfil vacío no entra en la lista. La posición sigue a la información completa y actualizada, no a quién trabaja mejor.</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        Ordenar su perfil no es publicidad pagada. No paga por cada clic: aprovecha al máximo un espacio gratuito que ya tiene. Eso sí, los resultados no son de un día para otro.
+      </div>
+    </div>
+  </section>
+
+  <!-- pricing -->
+  <section class="pricing" id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">CÓMO TRABAJAMOS Y PRECIOS</div>
+        <h2>Tres pasos, para parar cuando usted quiera</h2>
+        <p>Empiece gratis para ver cómo está su perfil. Si le sirve, una auditoría única deja la base en orden. Después decide si le conviene el manejo mensual. No pedimos pagos grandes por adelantado.</p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <div class="tier">PASO 1</div>
+          <h3>Mini Auditoría Gratuita</h3>
+          <div class="price"><b>Gratis</b></div>
+          <p class="for">Solo quiere saber qué le falta a su perfil</p>
+          <ul>
+            <li>Revisión de 3 a 5 puntos clave de su perfil</li>
+            <li>Un correo breve con lo que detectamos</li>
+            <li>Usted decide qué hacer con esa información</li>
+            <li>Sin llamadas de venta · no insistimos si no pregunta</li>
+          </ul>
+          <div class="card-cta"><a href="mailto:hjtrading1001@gmail.com?subject=%5BMini%20Auditor%C3%ADa%20Gratuita%5D%20Solicitud&amp;body=Nombre%20del%20negocio%3A%20%0ATipo%20de%20negocio%3A%20%0ACiudad%20%2F%20ZIP%3A%20%0AEnlace%20de%20Google%20Business%20Profile%20(si%20lo%20tiene)%3A%20%0AConsulta%3A%20">Pedir auditoría gratis</a></div>
+        </div>
+
+        <div class="card feat">
+          <div class="tier">PASO 2 · PAGO ÚNICO</div>
+          <h3>Auditoría GBP y Optimización Inicial</h3>
+          <div class="price"><b>$350</b><span>5 días hábiles</span></div>
+          <p class="for">Quiere dejar el perfil bien armado de una vez</p>
+          <ul>
+            <li>Auditoría completa de 25 puntos en Google Business Profile</li>
+            <li>Categoría principal y secundarias comparadas con competidores cercanos</li>
+            <li>Descripción de 750 caracteres, servicios y menú estructurados</li>
+            <li>5 preguntas y respuestas publicadas; guía de fotos y horarios</li>
+            <li>Informe base de posición local y plan de 30 días</li>
+          </ul>
+          <div class="card-cta"><a href="mailto:hjtrading1001@gmail.com?subject=%5BAuditor%C3%ADa%20GBP%20-%20%24350%5D%20Consulta%3A%20">Solicitar auditoría · $350</a></div>
+        </div>
+
+        <div class="card">
+          <div class="tier">PASO 3 · MENSUAL</div>
+          <h3>Manejo Mensual en Google Maps</h3>
+          <div class="price"><b>$550</b><span>/ mes</span></div>
+          <p class="for">Quiere mantener el perfil activo cada mes</p>
+          <ul>
+            <li>Una publicación semanal en Google (4 al mes)</li>
+            <li>Respuesta a cada reseña en menos de 24 horas</li>
+            <li>Control periódico de nombre, dirección y teléfono</li>
+            <li>Reportes de spam contra competidores con nombres inflados</li>
+            <li>Informe mensual de visibilidad y posiciones</li>
+          </ul>
+          <div class="card-cta"><a href="mailto:hjtrading1001@gmail.com?subject=%5BManejo%20Mensual%20-%20%24550%5D%20Consulta%3A%20">Consultar plan mensual</a></div>
+        </div>
+      </div>
+
+      <p class="price-foot">
+        <span>· La auditoría única se abona por adelantado; el plan mensual se factura al inicio de cada mes</span>
+        <span>· Negocios con varias sucursales: $950/mes. Limpieza en directorios (hasta 30 sitios) se cotiza aparte</span>
+      </p>
+
+      <div class="honest">
+        <strong>Nuestros primeros tres clientes</strong> reciben la auditoría única con tarifa reducida. Estamos construyendo casos reales que mostrar, por eso empezamos con un precio más bajo. Solo usamos su negocio como ejemplo con su permiso.
+      </div>
+    </div>
+  </section>
+
+  <!-- what we do -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">QUÉ INCLUYE EL TRABAJO</div>
+        <h2>Veinticinco puntos, uno por uno</h2>
+        <p>La lista de auditoría es fija y recibe los resultados por escrito. Estos son los puntos que los dueños notan primero.</p>
+      </div>
+
+      <div class="what-grid">
+        <div class="what">
+          <div class="ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" stroke="#414d63" stroke-width="1.7"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" stroke="#414d63" stroke-width="1.7"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" stroke="#414d63" stroke-width="1.7"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" stroke="#414d63" stroke-width="1.7"/></svg></div>
+          <h3>Categorías</h3>
+          <p>Su categoría decide en qué búsquedas puede aparecer. Buscamos las categorías secundarias que usan sus principales competidores y usted aún no tiene.</p>
+          <span class="tag">principal · secundarias</span>
+        </div>
+        <div class="what">
+          <div class="ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#414d63" stroke-width="1.7"/><circle cx="8.5" cy="10" r="1.6" stroke="#414d63" stroke-width="1.7"/><path d="M4 17l5.2-4.6 3.3 2.9L17 11l3 2.9" stroke="#414d63" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Fotos</h3>
+          <p>Logo, fachada, interior y fotos reales de su trabajo dan confianza. Quitamos vacíos y fotos viejas sin fecha, y fijamos el estándar para las nuevas.</p>
+          <span class="tag">base de 15+ fotos · nombres</span>
+        </div>
+        <div class="what">
+          <div class="ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="#414d63" stroke-width="1.7"/><path d="M12 7.2V12l3.2 2" stroke="#414d63" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+          <h3>Horarios y atributos</h3>
+          <p>Días festivos, horarios especiales, estacionamiento, métodos de pago y accesibilidad. Un “Abierto ahora” exacto suele ser el último paso antes de la llamada.</p>
+          <span class="tag">horarios especiales · pagos</span>
+        </div>
+        <div class="what">
+          <div class="ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M4 5.5h16v10.5H9.5L5 19.5V16H4z" stroke="#414d63" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
+          <h3>Preguntas y respuestas</h3>
+          <p>Publicamos las cinco preguntas que sus clientes hacen siempre y las respondemos desde el negocio. “¿Aceptan seguro?” o “¿Hay parking?” dejan de ser llamadas repetidas.</p>
+          <span class="tag">5 preguntas frecuentes</span>
+        </div>
+        <div class="what">
+          <div class="ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M12 3.6l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.8l5.9-.9z" stroke="#414d63" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
+          <h3>Reseñas</h3>
+          <p>La constancia y las respuestas importan más que el número total. Definimos cómo pedirlas y el tono de respuesta. No compramos ni inventamos reseñas.</p>
+          <span class="tag">tono de respuesta · guion</span>
+        </div>
+        <div class="what">
+          <div class="ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M9.5 14.5 14.5 9.5" stroke="#414d63" stroke-width="1.7" stroke-linecap="round"/><path d="M11.4 7.3 13 5.7a3.4 3.4 0 014.8 4.8l-1.6 1.6" stroke="#414d63" stroke-width="1.7" stroke-linecap="round"/><path d="M12.6 16.7 11 18.3a3.4 3.4 0 01-4.8-4.8l1.6-1.6" stroke="#414d63" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+          <h3>Consistencia en directorios</h3>
+          <p>Si su nombre, dirección o teléfono cambian entre Yelp, Apple Maps, Bing y Facebook, Google confía menos en el perfil. Los alineamos.</p>
+          <span class="tag">nombre · dirección · teléfono</span>
+        </div>
+      </div>
+
+      <p class="audit-note">El resto de los 25 puntos cubre el formato del nombre, el teléfono principal, el enlace web, atributos, la descripción de 750 caracteres, la tasa de respuesta a reseñas y cómo aparece en respuestas de IA. Recibe todo por escrito: estado actual y qué corregir, punto por punto.</p>
+    </div>
+  </section>
+
+  <!-- why -->
+  <section class="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">POR QUÉ NOSOTROS</div>
+        <h2>No hacemos promesas exageradas. Le enviamos los números cada mes.</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-item">
+          <h3>Equipo local en LA</h3>
+          <p>Con base en Los Angeles, atendiendo negocios en todo EE. UU. de forma remota. Sin call centers ni intermediarios: habla directo con quien hace el trabajo.</p>
+        </div>
+        <div class="why-item">
+          <h3>Informes mensuales claros</h3>
+          <p>Un reporte escrito breve cada mes con lo que cambió y lo que no. Sin paneles complicados, sin tecnicismos y sin ocultar cifras.</p>
+        </div>
+        <div class="why-item">
+          <h3>Sin contratos largos</h3>
+          <p>El plan mensual es mes a mes. Se detiene con un solo correo. Todo lo que construimos queda en su cuenta y no retenemos acceso.</p>
+        </div>
+        <div class="why-item">
+          <h3>Sin garantías falsas de ranking</h3>
+          <p>Nadie puede prometerle un puesto fijo en el mapa. Arreglamos lo que sí depende del perfil, y nunca inventamos reseñas ni datos.</p>
+        </div>
+      </div>
+      <p class="disclaimer">La visibilidad en el mapa depende de los criterios propios de Google; no podemos fijar su posición. Lo que sí hacemos es dejar su perfil exacto, completo y actualizado para cumplir esos criterios.</p>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">PREGUNTAS FRECUENTES</div>
+        <h2>Lo que preguntan los dueños antes de empezar</h2>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>¿Cuánto tarda en notarse un cambio en el mapa?</summary>
+          <div class="ans">Calcule unos 90 días para ver movimiento claro. El primer mes se dedica a corregir datos erróneos o faltantes; entre el segundo y tercer mes suele mejorar la visibilidad. Depende del rubro, la competencia local y sus reseñas, por eso no prometemos fechas exactas.</div>
+        </details>
+        <details>
+          <summary>¿Hay contrato o permanencia mínima?</summary>
+          <div class="ans">El manejo mensual funciona mes a mes sin permanencia mínima. Al final de cada mes decide si sigue. La auditoría única de $350 no es ningún contrato: termina cuando entregamos el informe.</div>
+        </details>
+        <details>
+          <summary>¿Qué necesito entregarles?</summary>
+          <div class="ans">Cuatro cosas: ① invitarnos como administrador en su Google Business Profile (usted mantiene la propiedad), ② algunas fotos de su local y trabajo, ③ confirmar horarios y servicios, ④ el tono que prefiere para responder reseñas. Del resto nos encargamos nosotros.</div>
+        </details>
+        <details>
+          <summary>¿Qué pasa si quiero cancelar?</summary>
+          <div class="ans">Un correo y listo, sin penalidad. El contenido del perfil, las fotos y los documentos quedan en su cuenta y nosotros nos retiramos del acceso.</div>
+        </details>
+        <details>
+          <summary>¿Garantizan reseñas o el primer lugar?</summary>
+          <div class="ans">No. Los negocios que compran reseñas o prometen puestos terminan suspendidos, y el daño recae en la cuenta del dueño. Dejamos el perfil exacto y completo; por eso nunca nos oirá prometer “el puesto #1”.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <div class="sec-kicker">CONTACTO</div>
+          <h2>Empiece con la mini auditoría gratis</h2>
+          <p>Envíenos el nombre de su negocio, a qué se dedica y su ciudad o código postal. Revisamos su perfil y le respondemos con 3 a 5 puntos concretos. Sin compromiso.</p>
+          <p style="font-size:14.5px;color:var(--muted);margin-top:10px">Teléfono, mensaje de texto o correo: lo que le resulte más cómodo. Fuera de horario, respondemos más rápido por texto o correo.</p>
+        </div>
+        <div class="mailbox">
+          <div class="lbl">TELÉFONO / TEXTO</div>
+          <a class="mail" href="tel:+12138047535">+1 213-804-7535</a>
+          <div class="lbl" style="margin-top:18px">CORREO</div>
+          <a class="mail" href="mailto:hjtrading1001@gmail.com">hjtrading1001@gmail.com</a>
+          <p class="hint">Si pone [Mini Auditoría Gratuita] en el asunto, lo revisamos aún más rápido.</p>
+          <a class="btn btn-primary" href="tel:+12138047535">Llamar ahora</a>
+          <a class="btn btn-ghost" style="width:100%;margin-top:10px" href="sms:+12138047535">Enviar texto</a>
+          <a class="btn btn-ghost" style="width:100%;margin-top:10px" href="mailto:hjtrading1001@gmail.com?subject=%5BMini%20Auditor%C3%ADa%20Gratuita%5D%20Solicitud&amp;body=Nombre%20del%20negocio%3A%20%0ATipo%20de%20negocio%3A%20%0ACiudad%20%2F%20ZIP%3A%20%0AEnlace%20de%20Google%20Business%20Profile%20(si%20lo%20tiene)%3A%20%0AConsulta%3A%20">Enviar correo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <b>URBAN HJ</b>
+      <span>Los Angeles, CA · Optimización de Google Business Profile (GBP)</span>
+      <span><a href="mailto:hjtrading1001@gmail.com">hjtrading1001@gmail.com</a></span>
+    </div>
+    <div class="foot-meta">
+      © 2026 URBAN HJ. Todos los derechos reservados.<br>
+      No garantizamos posiciones ni ingresos en Google Maps. Google y Google Maps son marcas de Google LLC.
+    </div>
+  </div>
+</footer>
+</body>
+</html>
