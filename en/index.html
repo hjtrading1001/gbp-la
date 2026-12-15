@@ -123,6 +123,7 @@
   /* pricing */
   .pricing{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px;align-items:stretch}
+  .cards.two{grid-template-columns:repeat(2,1fr);max-width:840px;margin-left:auto;margin-right:auto}
   .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;display:flex;flex-direction:column}
   .card.feat{border-color:var(--navy);box-shadow:0 14px 34px rgba(20,33,61,.1);position:relative}
   .card.feat::before{content:"START HERE";position:absolute;top:-11px;left:24px;background:var(--navy);color:#fff;font-size:11px;letter-spacing:.06em;font-weight:700;padding:4px 10px;border-radius:999px}
@@ -198,7 +199,7 @@
     .hero{padding:48px 0 46px}
     .hero-grid{grid-template-columns:1fr;gap:34px}
     .mock{order:2}
-    .steps,.cards,.what-grid{grid-template-columns:1fr}
+    .steps,.cards,.cards.two,.what-grid{grid-template-columns:1fr}
     .why-grid{grid-template-columns:1fr}
     .contact-box{grid-template-columns:1fr;padding:28px}
     section{padding:56px 0}
@@ -391,11 +392,58 @@
       <p class="price-foot">
         <span>· One-time audit is paid in advance; monthly management is billed at the start of each month</span>
         <span>· Multi-location businesses: $950/month. Listing-site cleanup (up to 30 sites) is quoted separately</span>
+        <span>· Lighter monthly care plans ($99 and $149) are just below</span>
       </p>
 
       <div class="honest">
         <strong>Our first three clients</strong> get the one-time audit at a reduced rate. We're still building a track record we can point to, so the rate starts lower to match. We only use the work as a case study with your permission.
       </div>
+    </div>
+  </section>
+
+  <!-- monthly care plans -->
+  <section id="care">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">MONTHLY CARE · FROM $99 A MONTH</div>
+        <h2>Monthly GBP management, one pass at a time</h2>
+        <p>A profile doesn't stay clean by itself. Hours go stale, new reviews sit unanswered, and photos from last spring are still the ones showing. A care plan is one pass a month that fixes what drifted, so the work from the one-time audit doesn't wear off.</p>
+      </div>
+
+      <div class="cards two">
+        <div class="card">
+          <div class="tier">MONTHLY · BASIC</div>
+          <h3>GBP Care</h3>
+          <div class="price"><b>$99</b><span>/ month</span></div>
+          <p class="for">You want the profile checked and kept current each month</p>
+          <ul>
+            <li>One check-and-fix pass a month: categories, services, hours, photos, Q&amp;A, and name/address/phone consistency</li>
+            <li>Two Google posts a month</li>
+            <li>Replies written to the reviews that came in</li>
+          </ul>
+          <div class="card-cta"><a href="mailto:hjtrading1001@gmail.com?subject=%5BMonthly%20Care%20-%20%2499%5D%20Question%3A%20">Ask about the $99 plan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="tier">MONTHLY · STANDARD</div>
+          <h3>GBP Care + Monthly Report</h3>
+          <div class="price"><b>$149</b><span>/ month</span></div>
+          <p class="for">You want to see the numbers each month</p>
+          <ul>
+            <li>Everything in the $99 plan</li>
+            <li>Four Google posts a month (one a week)</li>
+            <li>Monthly report: views, calls, direction requests, and review count</li>
+            <li>One nearby competitor compared on the same numbers</li>
+          </ul>
+          <div class="card-cta"><a href="mailto:hjtrading1001@gmail.com?subject=%5BMonthly%20Care%20-%20%24149%5D%20Question%3A%20">Ask about the $149 plan</a></div>
+        </div>
+      </div>
+
+      <p class="price-foot">
+        <span>· Billed at the start of each month, month to month</span>
+        <span>· The $550 plan above is the full-management tier: every review answered within 24 hours, spam reports, and a ranking report</span>
+        <span>· No plan guarantees rankings or revenue</span>
+      </p>
     </div>
   </section>
 
