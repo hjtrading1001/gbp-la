@@ -145,6 +145,21 @@
   .price-foot{margin-top:26px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px}
   .honest{margin-top:18px;background:#fff;border:1px dashed #cfd6e0;border-radius:12px;padding:16px 20px;font-size:14.5px;color:#3d4a5f}
 
+  /* website design */
+  .band{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .folio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+  .folio-item{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+  .folio-item:hover{border-color:#c3cbd7;box-shadow:0 12px 26px rgba(20,33,61,.08);transform:translateY(-2px)}
+  .folio-item img{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+  .folio-body{padding:18px 18px 20px}
+  .folio-body h3{font-size:16px}
+  .folio-body .url{font-size:12.5px;color:var(--muted);margin-top:5px;word-break:break-all}
+  .folio-body p{font-size:14px;margin-top:9px;color:var(--body)}
+  .folio-body .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px}
+  .folio-body .tags span{font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+  .sub-head{margin-top:52px}
+  .sub-head h2{font-size:clamp(21px,2.6vw,25px)}
+
   /* what we do */
   .what-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
   .what{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px}
@@ -198,7 +213,7 @@
     .hero{padding:48px 0 46px}
     .hero-grid{grid-template-columns:1fr;gap:34px}
     .mock{order:2}
-    .steps,.cards,.cards.two,.what-grid{grid-template-columns:1fr}
+    .steps,.cards,.cards.two,.what-grid,.folio{grid-template-columns:1fr}
     .why-grid{grid-template-columns:1fr}
     .contact-box{grid-template-columns:1fr;padding:28px}
     section{padding:56px 0}
@@ -392,6 +407,7 @@
         <span>· 1회 감사는 선불, 월간 관리는 매월 초 결제</span>
         <span>· 다지점이거나 목록 사이트 30곳 정리까지 필요하면 따로 상담</span>
         <span>· 가벼운 월정액 플랜(월 $99·$149)은 바로 아래에 있습니다</span>
+        <span>· 웹사이트 제작(고객당 $500~$1,000)은 아래쪽에 따로 정리해 두었습니다</span>
       </p>
 
       <div class="honest">
@@ -495,6 +511,113 @@
       </div>
 
       <p class="audit-note">그 밖에 상호명 표기, 대표 전화번호, 웹사이트 링크, 속성, 업체 소개 750자, 리뷰 답글률, AI 검색 노출 점검 등 총 25개 항목을 봅니다. 결과는 항목별로 지금 상태와 고칠 점을 적은 문서로 드립니다.</p>
+    </div>
+  </section>
+
+  <!-- 웹사이트 제작 -->
+  <section class="band" id="websites">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">웹사이트 제작 · $500~$1,000</div>
+        <h2>프로필이 전화를 받아도, 손님은 사이트를 열어 봅니다</h2>
+        <p>거기서 기다리는 게 느린 템플릿과 스톡 사진, 맨 아래에 숨어 있는 전화번호라면 전화는 거기서 끊깁니다. 동네 업체를 위한 작고 빠른 모바일 사이트를 만듭니다. 5~12페이지, 가격은 처음에 정한 그대로, 납기는 2~4주입니다. 프로필 정리하는 사람이 사이트까지 같이 합니다.</p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <div class="tier">STARTER</div>
+          <h3>5페이지 사이트</h3>
+          <div class="price"><b>$500</b><span>2주</span></div>
+          <p class="for">빨리 하나 갖춰 두고 싶을 때</p>
+          <ul>
+            <li>한 페이지 안 5개 섹션(홈·서비스·소개·후기·문의)</li>
+            <li>모바일 우선 레이아웃, 휴대폰·PC에서 확인</li>
+            <li>문의 폼 → 사장님 메일로 바로 전송</li>
+            <li>기본 SEO: 페이지 제목·설명, 상호·주소·전화 표시</li>
+            <li>수정 2회</li>
+          </ul>
+          <div class="card-cta"><a href="mailto:hjtrading1001@gmail.com?subject=%5B%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8%20-%20Starter%20%24500%5D%20%EB%AC%B8%EC%9D%98%3A%20">Starter 문의 · $500</a></div>
+        </div>
+
+        <div class="card">
+          <div class="tier">GROWTH</div>
+          <h3>8페이지 + 지도·지역 SEO</h3>
+          <div class="price"><b>$700</b><span>3주</span></div>
+          <p class="for">파는 물건으로 검색에 나오고 싶을 때</p>
+          <ul>
+            <li>최대 8페이지</li>
+            <li>사이트에 구글 지도·구글 비즈니스 프로필 연결</li>
+            <li>서비스별 페이지를 지역 검색어에 맞춰 작성</li>
+            <li>기본 SEO + 사이트맵 구글 서치 콘솔 제출</li>
+            <li>수정 3회</li>
+          </ul>
+          <div class="card-cta"><a href="mailto:hjtrading1001@gmail.com?subject=%5B%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8%20-%20Growth%20%24700%5D%20%EB%AC%B8%EC%9D%98%3A%20">Growth 문의 · $700</a></div>
+        </div>
+
+        <div class="card">
+          <div class="tier">COMPLETE</div>
+          <h3>12페이지 + 예약·결제</h3>
+          <div class="price"><b>$1,000</b><span>4주</span></div>
+          <p class="for">예약과 결제를 사이트에서 받고 싶을 때</p>
+          <ul>
+            <li>최대 12페이지</li>
+            <li>예약·결제 연동(스퀘어·스트라이프·이미 쓰는 도구)</li>
+            <li>지역 SEO 전체 구성 + 서비스별 페이지</li>
+            <li>수정 5회</li>
+            <li>1개월 유지보수 포함(업데이트·소소한 수정·폼 점검)</li>
+          </ul>
+          <div class="card-cta"><a href="mailto:hjtrading1001@gmail.com?subject=%5B%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8%20-%20Complete%20%241%2C000%5D%20%EB%AC%B8%EC%9D%98%3A%20">Complete 문의 · $1,000</a></div>
+        </div>
+      </div>
+
+      <p class="price-foot">
+        <span>· 포함: 디자인·제작·모바일 레이아웃·문의 폼·기본 SEO·오픈, 위에 적은 수정 횟수</span>
+        <span>· 불포함: 도메인(연 $10~20)과 호스팅(정적 사이트는 무료, 일반 호스팅은 월 $15 정도) — 둘 다 사장님 이름으로 사장님이 직접 결제</span>
+        <span>· 원고·사진: 짧은 질문지 답변으로 원고를 쓰고, 사진은 사장님이 주시는 것 또는 구글 비즈니스 프로필 사진을 씁니다</span>
+        <span>· 가격은 적힌 그대로입니다. 추가 할인도, 검색 순위 보장도 없습니다</span>
+      </p>
+
+      <div class="sec-head sub-head">
+        <div class="sec-kicker">직접 만든 사이트</div>
+        <h2>지금 열려 있는, 저희가 만든 사이트</h2>
+        <p>템플릿이나 남의 포트폴리오가 아니라 저희가 직접 만든 사이트입니다. 휴대폰으로 하나씩 눌러 보세요.</p>
+      </div>
+
+      <div class="folio">
+        <a class="folio-item" href="https://gbp.urbanhjshop.com/" target="_blank" rel="noopener noreferrer">
+          <img src="/assets/cases/case-gbp.jpg" width="800" height="500" loading="lazy" alt="gbp.urbanhjshop.com 화면: 남색·금색의 구글 비즈니스 프로필 대행 사이트">
+          <div class="folio-body">
+            <h3>GBP 대행 사이트 — 한국어·영어·스페인어</h3>
+            <div class="url">gbp.urbanhjshop.com</div>
+            <p>한 디자인을 세 언어로, 언어 전환과 hreflang까지. 자체 도메인을 붙여 운영 중입니다.</p>
+            <div class="tags"><span>3개 언어</span><span>커스텀 도메인</span><span>정적 사이트</span></div>
+          </div>
+        </a>
+
+        <a class="folio-item" href="https://hjtrading1001.github.io/webtools/" target="_blank" rel="noopener noreferrer">
+          <img src="/assets/cases/case-webtools.jpg" width="800" height="500" loading="lazy" alt="무료 웹툴 사이트 화면: 16개 도구 카드가 격자로 놓인 목록">
+          <div class="folio-body">
+            <h3>무료 웹툴 — 16종, 18페이지</h3>
+            <div class="url">hjtrading1001.github.io/webtools/</div>
+            <p>텍스트·이미지·PDF·QR·계산기 도구를 한 정적 사이트에. 서버도, 파일 업로드도, 설치도 없습니다.</p>
+            <div class="tags"><span>18페이지</span><span>프레임워크 없음</span><span>모바일 우선</span></div>
+          </div>
+        </a>
+
+        <a class="folio-item" href="https://hjtrading1001.github.io/trading-calculator/ko/" target="_blank" rel="noopener noreferrer">
+          <img src="/assets/cases/case-tradecalc.jpg" width="800" height="500" loading="lazy" alt="주식·코인 계산기 사이트 화면: 포지션 크기·물타기·손익 탭">
+          <div class="folio-body">
+            <h3>주식·코인 계산기 — 영어·한국어</h3>
+            <div class="url">hjtrading1001.github.io/trading-calculator/</div>
+            <p>포지션 크기·물타기·손익 계산기 세 가지와, 검색을 겨냥해 따로 쓴 /ko/ 한국어 페이지.</p>
+            <div class="tags"><span>영/한</span><span>SEO 페이지</span><span>즉시 로딩</span></div>
+          </div>
+        </a>
+      </div>
+
+      <div class="honest">
+        <strong>웹사이트 제작 고객 사례가 아직 없는 이유.</strong> 아직 업체 사이트를 만들어 드린 적이 없어서 고객 사례가 없습니다. 없는 사례를 지어내는 건 쉽지만 사장님께는 아무 값어치가 없습니다. 위 세 개는 저희가 직접 만들고 배포해 지금 운영 중인 사이트입니다. 첫 고객 프로젝트는 허락을 받은 뒤 여기에 올리겠습니다.
+      </div>
     </div>
   </section>
 
